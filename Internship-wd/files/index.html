@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Kishore – B.Tech CSE Student & Full Stack Developer from Chennai. React, Node.js, MongoDB."/>
+  <meta name="keywords"    content="Kishore, portfolio, student, full stack developer, React, Node.js, Chennai"/>
+  <meta name="author"      content="Kishore"/>
+  <title>Kishore | Student Portfolio</title>
+  <link rel="icon" href="data:image/svg+xml, <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'> <text y='.9em' font-size='90'>💻</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="style.css" rel="stylesheet">
+  <script src="script.js"></script>
+</head>
+<body>
+
+<div id="progress-bar"></div>
+<button id="scroll-top">↑</button>
+<canvas id="particles"></canvas>
+
+<header id="navbar">
+  <div class="nav-inner">
+
+    <a href="#hero" class="nav-logo">
+      <div class="nav-logo-dot"></div>
+      kishore.dev
+    </a>
+
+    <nav class="nav-buttons">
+      <a href="#about"      class="nav-btn" data-sec="about">About</a>
+      <a href="#skills"     class="nav-btn" data-sec="skills">Skills</a>
+      <a href="#projects"   class="nav-btn" data-sec="projects">Projects</a>
+      <a href="#experience" class="nav-btn" data-sec="experience">Experience</a>
+      <a href="#contact"    class="nav-btn" data-sec="contact">Contact Me</a>
+    </nav>
+    <a href="#" class="nav-hire">Hire Me</a>
+
+    <button class="ham-btn" id="ham-btn" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <div class="mob-menu" id="mob-menu">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact Me</a>
+    <a href="#" class="mob-hire">Hire Me</a>
+  </div>
+</header>
+
+
+<section id="hero">
+  <div class="hero-orb orb-1"></div>
+  <div class="hero-orb orb-2"></div>
+  <div class="hero-orb orb-3"></div>
+
+  <div class="hero-content">
+    <div class="hero-badge">
+      <span class="badge-dot"></span>
+      Available for Internships &amp; Full-time Roles
+    </div>
+
+    <p class="hero-hi">Hello, I'm</p>
+    <h1 class="hero-name"><span class="highlight">Kishore</span></h1>
+
+    <h2>
+      <span">Full Stack Developer</span>
+    </h2>
+
+    <p class="hero-desc">
+      A <strong>B.Tech Computer Science</strong> student at Anna University, Chennai (2024 graduate)
+      passionate about building clean, fast, and user-friendly web applications.
+      I love turning ideas into real products using <strong>React, Node.js, and MongoDB</strong>.
+    </p>
+
+    <div class="hero-cta">
+      <a href="#projects" class="btn-primary">View My Work →</a>
+      <a href="#contact"  class="btn-outline">Get In Touch</a>
+      <a href="#"         class="btn-outline">Download CV ↓</a>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat">
+        <span class="stat-num" id="s1">3+</span>
+        <span class="stat-label">Years Coding</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num" id="s2">22+</span>
+        <span class="stat-label">Projects Built</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num" id="s3">15+</span>
+        <span class="stat-label">Happy Clients</span>
+      </div>
+    </div>
+
+    <div class="hero-socials">
+      <a href="https://github.com"   target="_blank" title="GitHub">
+        <svg viewBox="0 0 24 24"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.1 3.29 9.42 7.86 10.96.58.1.79-.25.79-.56v-2.02c-3.2.69-3.88-1.54-3.88-1.54-.52-1.34-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.19a11.05 11.05 0 0 1 5.8 0c2.2-1.5 3.18-1.19 3.18-1.19.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.35.78 1.05.78 2.12v3.14c0 .31.21.67.8.56C20.22 21.41 23.5 17.1 23.5 12 23.5 5.65 18.35.5 12 .5z"/></svg>
+      </a>
+      <a href="https://linkedin.com" target="_blank" title="LinkedIn">
+        <svg viewBox="0 0 24 24"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.95v5.66H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.35-1.85 3.58 0 4.25 2.36 4.25 5.43v6.31zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM3.56 20.45h3.56V9H3.56v11.45z"/></svg>
+      </a>
+      <a href="mailto:kishore.dev@gmail.com" title="Email">
+        <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<section id="about">
+  <div class="container">
+    <p class="sec-label">Get to know me</p>
+    <h2 class="sec-heading">About Me</h2>
+
+    <div class="about-grid">
+      <div class="about-body">
+        <p>
+          Hey! I'm <strong>Kishore</strong>, a Computer Science graduate from
+          <strong>Anna University, Chennai</strong> (Class of 2024), with a CGPA of 8.7/10.
+          I'm a self-driven developer who loves building things that live on the internet —
+          from small tools to full-scale web applications.
+        </p>
+        <p>
+          My journey into coding started in my first year of college when I built a simple
+          to-do app and got completely hooked. Since then, I've spent countless hours on
+          side projects, internships, and open-source contributions — constantly pushing
+          myself to learn something new every week.
+        </p>
+        <p>
+          I'm currently looking for <strong>full-time roles</strong> as a Frontend or
+          Full Stack Developer where I can contribute to real products and grow alongside
+          a great team. I'm also open to <strong>freelance projects</strong>.
+        </p>
+
+        <p class="tech-mini-label">Technologies I've been working with recently:</p>
+        <ul class="tech-mini-list">
+          <li>React.js</li>
+          <li>Node.js</li>
+          <li>TypeScript</li>
+          <li>MongoDB</li>
+          <li>Next.js</li>
+          <li>Tailwind CSS</li>
+          <li>Express.js</li>
+          <li>Git &amp; GitHub</li>
+        </ul>
+
+        <div class="about-cards">
+          <div class="acard"><div class="acard-num">3+</div><div class="acard-lbl">Years Coding</div></div>
+          <div class="acard"><div class="acard-num">22+</div><div class="acard-lbl">Projects</div></div>
+          <div class="acard"><div class="acard-num">15+</div><div class="acard-lbl">Clients</div></div>
+          <div class="acard"><div class="acard-num">8.7</div><div class="acard-lbl">CGPA / 10</div></div>
+        </div>
+      </div>
+
+      <div class="photo-box">
+        <div class="photo-inner">
+          <div class="photo-initials">KS</div>
+        </div>
+        <div class="photo-shadow"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="container">
+    <p class="sec-label">What I work with</p>
+    <h2 class="sec-heading">Skills &amp; Technologies</h2>
+
+    <div class="skills-grid">
+
+      <div class="skill-card">
+        <div class="skill-card-top">
+          <div class="skill-icon si-cyan">⚡</div>
+          <div><div class="skill-title">Frontend</div><div class="skill-sub">React · CSS · UI</div></div>
+        </div>
+        <div class="bar-item"><div class="bar-row"><span>HTML5 &amp; CSS3</span><span class="bar-pct">96%</span></div><div class="bar-track"><div class="bar-fill bf-cyan" data-w="96%"></div></div></div>
+        <div class="bar-item"><div class="bar-row"><span>React.js</span><span class="bar-pct">90%</span></div><div class="bar-track"><div class="bar-fill bf-cyan" data-w="90%"></div></div></div>
+        <div class="bar-item"><div class="bar-row"><span>JavaScript (ES6+)</span><span class="bar-pct">88%</span></div><div class="bar-track"><div class="bar-fill bf-cyan" data-w="88%"></div></div></div>
+        <div class="bar-item"><div class="bar-row"><span>TypeScript</span><span class="bar-pct">82%</span></div><div class="bar-track"><div class="bar-fill bf-cyan" data-w="82%"></div></div></div>
+        <div class="bar-item"><div class="bar-row"><span>Tailwind CSS</span><span class="bar-pct">88%</span></div><div class="bar-track"><div class="bar-fill bf-cyan" data-w="88%"></div></div></div>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-card-top">
+          <div class="skill-icon si-purple">🛠</div>
+          <div><div class="skill-title">Backend &amp; Database</div><div class="skill-sub">Node · Express · MongoDB</div></div>
+        </div>
+        <div class="bar-item"><div class="bar-row"><span>Node.js</span><span class="bar-pct">85%</span></div><div class="bar-track"><div class="bar-fill bf-purple" data-w="85%"></div></div></div>
+        <div class="bar-item"><div class="bar-row"><span>Express.js</span><span class="bar-pct">83%</span></div><div class="bar-track"><div class="bar-fill bf-purple" data-w="83%"></div></div></div>
+        <div class="bar-item"><div class="bar-row"><span>MongoDB</span><span class="bar-pct">80%</span></div><div class="bar-track"><div class="bar-fill bf-purple" data-w="80%"></div></div></div>
+        <div class="bar-item"><div class="bar-row"><span>MySQL</span><span class="bar-pct">72%</span></div><div class="bar-track"><div class="bar-fill bf-purple" data-w="72%"></div></div></div>
+        <div class="bar-item"><div class="bar-row"><span>REST API Design</span><span class="bar-pct">86%</span></div><div class="bar-track"><div class="bar-fill bf-purple" data-w="86%"></div></div></div>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-card-top">
+          <div class="skill-icon si-orange">🔧</div>
+          <div><div class="skill-title">Tools &amp; DevOps</div><div class="skill-sub">Git · Figma · Deploy</div></div>
+        </div>
+        <div class="bar-item"><div class="bar-row"><span>Git &amp; GitHub</span><span class="bar-pct">90%</span></div><div class="bar-track"><div class="bar-fill bf-orange" data-w="90%"></div></div></div>
+        <div class="bar-item"><div class="bar-row"><span>Figma (UI Design)</span><span class="bar-pct">75%</span></div><div class="bar-track"><div class="bar-fill bf-orange" data-w="75%"></div></div></div>
+        <div class="bar-item"><div class="bar-row"><span>Vercel / Netlify</span><span class="bar-pct">87%</span></div><div class="bar-track"><div class="bar-fill bf-orange" data-w="87%"></div></div></div>
+        <div class="bar-item"><div class="bar-row"><span>Docker (basics)</span><span class="bar-pct">58%</span></div><div class="bar-track"><div class="bar-fill bf-orange" data-w="58%"></div></div></div>
+        <div class="bar-item"><div class="bar-row"><span>Jest Testing</span><span class="bar-pct">65%</span></div><div class="bar-track"><div class="bar-fill bf-orange" data-w="65%"></div></div></div>
+      </div>
+    </div>
+
+    <div class="badges-row">
+      <span class="badge"><span class="badge-dot" style="background:#61dafb"></span>React</span>
+      <span class="badge"><span class="badge-dot" style="background:#3178c6"></span>TypeScript</span>
+      <span class="badge"><span class="badge-dot" style="background:#68a063"></span>Node.js</span>
+      <span class="badge"><span class="badge-dot" style="background:#47a248"></span>MongoDB</span>
+      <span class="badge"><span class="badge-dot" style="background:#06b6d4"></span>Tailwind</span>
+      <span class="badge"><span class="badge-dot" style="background:#fff"></span>Next.js</span>
+      <span class="badge"><span class="badge-dot" style="background:#e34f26"></span>HTML5</span>
+      <span class="badge"><span class="badge-dot" style="background:#264de4"></span>CSS3</span>
+      <span class="badge"><span class="badge-dot" style="background:#f7df1e"></span>JavaScript</span>
+      <span class="badge"><span class="badge-dot" style="background:#f05033"></span>Git</span>
+      <span class="badge"><span class="badge-dot" style="background:#a259ff"></span>Figma</span>
+      <span class="badge"><span class="badge-dot" style="background:#4479a1"></span>MySQL</span>
+      <span class="badge"><span class="badge-dot" style="background:#e535ab"></span>GraphQL</span>
+      <span class="badge"><span class="badge-dot" style="background:#2496ed"></span>Docker</span>
+      <span class="badge"><span class="badge-dot" style="background:#00c7b7"></span>Netlify</span>
+      <span class="badge"><span class="badge-dot" style="background:#fff"></span>Vercel</span>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="container">
+    <p class="sec-label">What I've built</p>
+    <h2 class="sec-heading">Projects</h2>
+
+    <div class="proj-filter">
+      <button class="pf-btn active" data-f="all">All</button>
+      <button class="pf-btn" data-f="fullstack">Full Stack</button>
+      <button class="pf-btn" data-f="frontend">Frontend</button>
+      <button class="pf-btn" data-f="backend">Backend</button>
+    </div>
+
+    <div class="proj-grid">
+
+      <div class="proj-card" data-type="fullstack">
+        <div class="proj-thumb"><div class="proj-thumb-inner t1">🛒</div>
+          <div class="proj-overlay">
+            <a href="#" class="proj-link-btn" title="Live"><svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <a href="#" class="proj-link-btn" title="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.1 3.29 9.42 7.86 10.96.58.1.79-.25.79-.56v-2.02c-3.2.69-3.88-1.54-3.88-1.54-.52-1.34-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.19a11.05 11.05 0 0 1 5.8 0c2.2-1.5 3.18-1.19 3.18-1.19.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.35.78 1.05.78 2.12v3.14c0 .31.21.67.8.56C20.22 21.41 23.5 17.1 23.5 12 23.5 5.65 18.35.5 12 .5z"/></svg></a>
+          </div>
+        </div>
+        <div class="proj-body">
+          <div class="proj-tags"><span class="ptag pt-c">React</span><span class="ptag pt-p">Node.js</span><span class="ptag pt-o">MongoDB</span><span class="ptag pt-g">Stripe</span></div>
+          <div class="proj-name">NativeCart — E-Commerce Platform</div>
+          <p class="proj-desc">Full-stack marketplace with role-based JWT auth, product management, real-time cart, Stripe payments, and an admin analytics dashboard. Final year major project.</p>
+          <div class="proj-foot"><a href="#" class="proj-foot-link">🔗 Live Demo</a><a href="#" class="proj-foot-link">📂 GitHub</a></div>
+        </div>
+      </div>
+
+      <div class="proj-card" data-type="frontend">
+        <div class="proj-thumb"><div class="proj-thumb-inner t2">📊</div>
+          <div class="proj-overlay">
+            <a href="#" class="proj-link-btn" title="Live"><svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <a href="#" class="proj-link-btn" title="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.1 3.29 9.42 7.86 10.96.58.1.79-.25.79-.56v-2.02c-3.2.69-3.88-1.54-3.88-1.54-.52-1.34-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.19a11.05 11.05 0 0 1 5.8 0c2.2-1.5 3.18-1.19 3.18-1.19.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.35.78 1.05.78 2.12v3.14c0 .31.21.67.8.56C20.22 21.41 23.5 17.1 23.5 12 23.5 5.65 18.35.5 12 .5z"/></svg></a>
+          </div>
+        </div>
+        <div class="proj-body">
+          <div class="proj-tags"><span class="ptag pt-p">React</span><span class="ptag pt-c">TypeScript</span><span class="ptag pt-c">Recharts</span></div>
+          <div class="proj-name">PulseBoard — Analytics Dashboard</div>
+          <p class="proj-desc">Real-time analytics UI with WebSocket charts, date-range filters, CSV export, and dark/light mode. Built for a startup's internal reporting team.</p>
+          <div class="proj-foot"><a href="#" class="proj-foot-link">🔗 Live</a><a href="#" class="proj-foot-link">📂 GitHub</a></div>
+        </div>
+      </div>
+
+      <div class="proj-card" data-type="fullstack">
+        <div class="proj-thumb"><div class="proj-thumb-inner t3">💬</div>
+          <div class="proj-overlay">
+            <a href="#" class="proj-link-btn" title="Live"><svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <a href="#" class="proj-link-btn" title="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.1 3.29 9.42 7.86 10.96.58.1.79-.25.79-.56v-2.02c-3.2.69-3.88-1.54-3.88-1.54-.52-1.34-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.19a11.05 11.05 0 0 1 5.8 0c2.2-1.5 3.18-1.19 3.18-1.19.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.35.78 1.05.78 2.12v3.14c0 .31.21.67.8.56C20.22 21.41 23.5 17.1 23.5 12 23.5 5.65 18.35.5 12 .5z"/></svg></a>
+          </div>
+        </div>
+        <div class="proj-body">
+          <div class="proj-tags"><span class="ptag pt-c">React</span><span class="ptag pt-p">Socket.io</span><span class="ptag pt-o">Express</span></div>
+          <div class="proj-name">Chattr — Real-Time Chat App</div>
+          <p class="proj-desc">Live group chat with JWT auth, typing indicators, emoji reactions, and image sharing. Won 2nd place at college hackathon — 50+ users live tested. 🥈</p>
+          <div class="proj-foot"><a href="#" class="proj-foot-link">🔗 Live</a><a href="#" class="proj-foot-link">📂 GitHub</a></div>
+        </div>
+      </div>
+
+      <div class="proj-card" data-type="backend">
+        <div class="proj-thumb"><div class="proj-thumb-inner t4">🔐</div>
+          <div class="proj-overlay">
+            <a href="#" class="proj-link-btn" title="Docs"><svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <a href="#" class="proj-link-btn" title="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.1 3.29 9.42 7.86 10.96.58.1.79-.25.79-.56v-2.02c-3.2.69-3.88-1.54-3.88-1.54-.52-1.34-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.19a11.05 11.05 0 0 1 5.8 0c2.2-1.5 3.18-1.19 3.18-1.19.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.35.78 1.05.78 2.12v3.14c0 .31.21.67.8.56C20.22 21.41 23.5 17.1 23.5 12 23.5 5.65 18.35.5 12 .5z"/></svg></a>
+          </div>
+        </div>
+        <div class="proj-body">
+          <div class="proj-tags"><span class="ptag pt-p">Node.js</span><span class="ptag pt-o">JWT</span><span class="ptag pt-g">MongoDB</span></div>
+          <div class="proj-name">AuthKit — Auth Microservice</div>
+          <p class="proj-desc">Reusable auth API — JWT + refresh tokens, Google OAuth, rate limiting, email verification, Swagger docs. Currently powering 3 of my own projects.</p>
+          <div class="proj-foot"><a href="#" class="proj-foot-link">🔗 Docs</a><a href="#" class="proj-foot-link">📂 GitHub</a></div>
+        </div>
+      </div>
+
+      <div class="proj-card" data-type="frontend">
+        <div class="proj-thumb"><div class="proj-thumb-inner t5">🌤</div>
+          <div class="proj-overlay">
+            <a href="#" class="proj-link-btn" title="Live"><svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <a href="#" class="proj-link-btn" title="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.1 3.29 9.42 7.86 10.96.58.1.79-.25.79-.56v-2.02c-3.2.69-3.88-1.54-3.88-1.54-.52-1.34-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.19a11.05 11.05 0 0 1 5.8 0c2.2-1.5 3.18-1.19 3.18-1.19.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.35.78 1.05.78 2.12v3.14c0 .31.21.67.8.56C20.22 21.41 23.5 17.1 23.5 12 23.5 5.65 18.35.5 12 .5z"/></svg></a>
+          </div>
+        </div>
+        <div class="proj-body">
+          <div class="proj-tags"><span class="ptag pt-c">Vanilla JS</span><span class="ptag pt-g">OpenWeather API</span></div>
+          <div class="proj-name">SkyCast — Weather App</div>
+          <p class="proj-desc">7-day animated weather forecast with geolocation, AQI display, and dynamic sky backgrounds that respond to actual weather conditions and time of day.</p>
+          <div class="proj-foot"><a href="#" class="proj-foot-link">🔗 Live</a><a href="#" class="proj-foot-link">📂 GitHub</a></div>
+        </div>
+      </div>
+
+      <div class="proj-card" data-type="fullstack">
+        <div class="proj-thumb"><div class="proj-thumb-inner t6">✅</div>
+          <div class="proj-overlay">
+            <a href="#" class="proj-link-btn" title="Live"><svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <a href="#" class="proj-link-btn" title="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.1 3.29 9.42 7.86 10.96.58.1.79-.25.79-.56v-2.02c-3.2.69-3.88-1.54-3.88-1.54-.52-1.34-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.19a11.05 11.05 0 0 1 5.8 0c2.2-1.5 3.18-1.19 3.18-1.19.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.35.78 1.05.78 2.12v3.14c0 .31.21.67.8.56C20.22 21.41 23.5 17.1 23.5 12 23.5 5.65 18.35.5 12 .5z"/></svg></a>
+          </div>
+        </div>
+        <div class="proj-body">
+          <div class="proj-tags"><span class="ptag pt-c">Next.js</span><span class="ptag pt-p">PostgreSQL</span><span class="ptag pt-o">Prisma</span></div>
+          <div class="proj-name">Planr — Team Task Manager</div>
+          <p class="proj-desc">Kanban board with drag-and-drop tasks, sprint planning, GitHub issue sync, and email reminders. Currently live and used by a 12-person dev team.</p>
+          <div class="proj-foot"><a href="#" class="proj-foot-link">🔗 Live</a><a href="#" class="proj-foot-link">📂 GitHub</a></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="container">
+    <p class="sec-label">My journey</p>
+    <h2 class="sec-heading">Experience &amp; Education</h2>
+    <div class="exp-grid">
+
+      <div>
+        <div class="certs-heading" style="margin:0 0 1.25rem">Work Experience</div>
+        <div class="timeline">
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-date">Feb 2024 – Present · Chennai</div>
+            <div class="tl-role">Junior Full Stack Developer</div>
+            <div class="tl-company">TechNova Solutions <span class="tl-badge">Full-time</span></div>
+            <div class="tl-desc">Building 3 client-facing React + Node.js apps for 5,000+ daily users. Reduced API response time by 38% with Redis caching. Mentoring 2 junior interns through code reviews.</div>
+            <div class="tl-techs"><span class="tl-tech">React</span><span class="tl-tech">Node.js</span><span class="tl-tech">MongoDB</span><span class="tl-tech">Redis</span><span class="tl-tech">TypeScript</span></div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-date">Jul 2023 – Jan 2024 · Remote</div>
+            <div class="tl-role">Frontend Developer Intern</div>
+            <div class="tl-company">CodeCraft Labs <span class="tl-badge">Internship</span></div>
+            <div class="tl-desc">Rebuilt legacy admin dashboard in React + TypeScript, cutting load time by 2.5s. Built a 40+ component library used across 4 internal products.</div>
+            <div class="tl-techs"><span class="tl-tech">React</span><span class="tl-tech">TypeScript</span><span class="tl-tech">Storybook</span><span class="tl-tech">Figma</span></div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-date">2022 – 2023 · Freelance</div>
+            <div class="tl-role">Web Developer &amp; Designer</div>
+            <div class="tl-company">Self-employed <span class="tl-badge">Freelance</span></div>
+            <div class="tl-desc">Designed and shipped 12+ websites for local Chennai businesses — from Figma to Netlify/Vercel deployment. Full lifecycle management including client calls.</div>
+            <div class="tl-techs"><span class="tl-tech">HTML/CSS</span><span class="tl-tech">JavaScript</span><span class="tl-tech">Figma</span><span class="tl-tech">WordPress</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="certs-heading" style="margin:0 0 0.75rem">Education</div>
+        <div class="edu-cards">
+          <div class="edu-card">
+            <div class="edu-icon">🎓</div>
+            <div class="edu-degree">B.Tech – Computer Science &amp; Engineering</div>
+            <div class="edu-school">Anna University, Chennai</div>
+            <div class="edu-year">2020 – 2024 · CGPA: 8.7 / 10</div>
+          </div>
+          <div class="edu-card">
+            <div class="edu-icon">🏫</div>
+            <div class="edu-degree">Higher Secondary – Computer Science</div>
+            <div class="edu-school">St. Joseph's HSS, Chennai</div>
+            <div class="edu-year">Completed 2020 · 94.2%</div>
+          </div>
+        </div>
+        <div class="certs-heading">Certifications</div>
+        <div class="certs-grid">
+          <div class="cert-item">🏆 Meta Frontend Dev</div>
+          <div class="cert-item">🏆 Full Stack MERN</div>
+          <div class="cert-item">🏆 JS Algorithms (FCC)</div>
+          <div class="cert-item">🏆 Responsive Web (FCC)</div>
+          <div class="cert-item">🏆 React – Scrimba Pro</div>
+          <div class="cert-item">🏆 Node.js Bootcamp</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <p class="contact-intro">What's next?</p>
+    <h2 class="contact-head">Get In Touch</h2>
+    <p class="contact-sub">
+      I'm currently open to <strong>full-time roles</strong> and <strong>freelance projects</strong>.
+      Whether you have an opportunity, a project idea, or just want to say hi — my inbox is always open!
+    </p>
+    <a href="mailto:kishore.dev@gmail.com" class="btn-primary">Say Hello ✉</a>
+    <div class="contact-grid">
+      <div class="contact-links">
+        <a href="mailto:kishore.dev@gmail.com" class="clink">
+          <div class="clink-icon">📧</div>
+          <div><span class="clink-label">Email</span>kishore.dev@gmail.com</div>
+        </a>
+        <a href="tel:+919876543210" class="clink">
+          <div class="clink-icon">📱</div>
+          <div><span class="clink-label">Phone</span>+91 98765 43210</div>
+        </a>
+        <a href="https://linkedin.com" target="_blank" class="clink">
+          <div class="clink-icon">💼</div>
+          <div><span class="clink-label">LinkedIn</span>linkedin.com/in/kishore</div>
+        </a>
+        <a href="https://github.com" target="_blank" class="clink">
+          <div class="clink-icon">🐙</div>
+          <div><span class="clink-label">GitHub</span>github.com/kishore</div>
+        </a>
+      </div>
+      <form onsubmit="event.preventDefault(); sendForm();">
+        <div class="form-row2">
+          <div class="fg"><label for="c-name">First Name *</label><input type="text" id="c-name" placeholder="Priya" required/></div>
+          <div class="fg"><label for="c-lname">Last Name</label><input type="text" id="c-lname" placeholder="Ramesh"/></div>
+        </div>
+        <div class="fg"><label for="c-mail">Email *</label><input type="email" id="c-mail" placeholder="priya@company.com" required/></div>
+        <div class="fg"><label for="c-sub">Subject</label><input type="text" id="c-sub" placeholder="Job Opportunity / Project Inquiry"/></div>
+        <div class="fg"><label for="c-msg">Message *</label><textarea id="c-msg" placeholder="Hi Kishore, I came across your portfolio and..." required></textarea></div>
+        <button type="submit" class="form-submit-btn" id="send-btn">Send Message</button>
+        <div class="form-feedback" id="form-fb"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-socials">
+      <a href="https://github.com" target="_blank" title="GitHub"><svg viewBox="0 0 24 24"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.1 3.29 9.42 7.86 10.96.58.1.79-.25.79-.56v-2.02c-3.2.69-3.88-1.54-3.88-1.54-.52-1.34-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.19a11.05 11.05 0 0 1 5.8 0c2.2-1.5 3.18-1.19 3.18-1.19.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.35.78 1.05.78 2.12v3.14c0 .31.21.67.8.56C20.22 21.41 23.5 17.1 23.5 12 23.5 5.65 18.35.5 12 .5z"/></svg></a>
+      <a href="https://linkedin.com" target="_blank" title="LinkedIn"><svg viewBox="0 0 24 24"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.95v5.66H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.35-1.85 3.58 0 4.25 2.36 4.25 5.43v6.31zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM3.56 20.45h3.56V9H3.56v11.45z"/></svg></a>
+      <a href="mailto:kishore.dev@gmail.com" title="Email"><svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg></a>
+    </div>
+    <p class="footer-copy">Designed &amp; Built by <a href="#">Kishore</a> · 2025</p>
+  </div>
+</footer>
+</body>
+</html>
